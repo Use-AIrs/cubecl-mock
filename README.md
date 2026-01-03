@@ -1,3 +1,7 @@
+
+## This is an modifyed version of CubeCl with addional NCCL module in CubeCl CUDA. 
+## This is only for UseAirs preview purposes.
+
 <div align="center">
 <img src="./assets/logo.drawio.svg" width="400px"/>
 
